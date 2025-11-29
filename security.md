@@ -1,0 +1,27 @@
+- SQL Injection (SQLi)
+- Session
+- JWT
+- Cross-Site Scripting (XSS)
+- Cross-Site Request Forgery (CSRF)
+- Logging & Monitoring
+- Server-Side Request Forgery (SSRF)
+- Authentication / Authorization
+- Hashing (bcrypt, Argon2, scrypt, PBKDF2)
+- Encryption / Decryption
+- HTTPS
+- Security of data at rest and motion
+- API Security
+  - Rate limiting & throttling
+  - CORS configuration
+  - REST best practices (use POST for mutations, proper status codes)
+  - HTTP Status Code
+  - use of Middleware for authentication and authorization
+- Secure cookie attributes: HttpOnly, Secure, SameSite=Strict/Lax
+- ENV and API KEY management
+- OAuth / OAuth2
+- Zero Trust Architecture (important)
+  - Principle of least privilege
+  - Input validation
+- Firewall
+- Load Balancing
+- VPN
